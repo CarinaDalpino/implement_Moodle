@@ -1,0 +1,39 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Atualizar o link da estimativa em docs/architecture-design.md": [
+      {
+        "executionId": "0fc04c5b-3165-4ef4-a2af-7415f4bd1166",
+        "chatSessionId": "sess_73a90eb3-24a0-4302-b25a-4cc982815dd3",
+        "timestamp": 1795888687233
+      },
+      {
+        "executionId": "0fc04c5b-3165-4ef4-a2af-7415f4bd1166",
+        "chatSessionId": "sess_73a90eb3-24a0-4302-b25a-4cc982815dd3",
+        "timestamp": 1795888692968
+      },
+      {
+        "executionId": "0fc04c5b-3165-4ef4-a2af-7415f4bd1166",
+        "chatSessionId": "sess_73a90eb3-24a0-4302-b25a-4cc982815dd3",
+        "timestamp": 1795888722264
+      }
+    ],
+    "2. Conferir testes e ausência de pendências": [
+      {
+        "executionId": "0fc04c5b-3165-4ef4-a2af-7415f4bd1166",
+        "chatSessionId": "sess_73a90eb3-24a0-4302-b25a-4cc982815dd3",
+        "timestamp": 1795888687319
+      },
+      {
+        "executionId": "0fc04c5b-3165-4ef4-a2af-7415f4bd1166",
+        "chatSessionId": "sess_73a90eb3-24a0-4302-b25a-4cc982815dd3",
+        "timestamp": 1795888727232
+      },
+      {
+        "executionId": "0fc04c5b-3165-4ef4-a2af-7415f4bd1166",
+        "chatSessionId": "sess_73a90eb3-24a0-4302-b25a-4cc982815dd3",
+        "timestamp": 1795888785068
+      }
+    ]
+  }
+}

@@ -199,6 +199,6 @@ Valores On-Demand de referência em `us-east-1`, considerando uso contínuo (730
 | VPC, subnets, Internet Gateway, route tables e security groups | Sem cobrança | 0,00 |
 | **Total estimado** | | **28,28** |
 
-> Referência: [AWS Pricing Calculator](https://calculator.aws/) — use o link para obter valores atualizados e gerar um link compartilhável da sua estimativa.
+> Referência: [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=e80214867de46f9e298c5e06e178b210c21bfbbc) — estimativa do projeto, que pode ser aberta para conferir valores atualizados.
 
-Estimativa gerada na AWS Pricing Calculator: [link da estimativa](https://calculator.aws/)
+Estimativa gerada na AWS Pricing Calculator (região `us-east-1`): [estimativa no AWS Pricing Calculator](https://calculator.aws/#/estimate?id=e80214867de46f9e298c5e06e178b210c21bfbbc)
